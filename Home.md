@@ -50,3 +50,16 @@ Este es el encargado de gestionar la red de Carpooling, siendo el responsable de
 * Gestionar rutas: Debe calcular las rutas más cortas para los dos modos de viaje.
 
 * Top 5: Debe mostrar los 5 empleados con vehículos con más viajes realizados. El ordenamiento debe realizarse por medio de Insertion Sort diseñado por los estudiantes.
+
+Estructuras de datos desarrollados
+
+-Array Lists: La clase Array List en java, es una clase que permite almacenar los datos de manera similar a los arrays, con la ventaja de que el numero de elementos que almacena, lo hace de forma dinámica, es decir, que no es necesario declarar su tamaño, como pasa con los arrays.
+
+-Graphs: Los grafos son comúnmente son utilizados para el modelado de problemas, este consiste de un grupo de nodos, estos conectados entre si, o creando nuevas conexiones.
+
+
+Algoritmos desarrollados
+
+-Dijkstra Algorithm: Es también denominado el algoritmo de caminos cortos, es un modelo que se clasifica dentro de los modelos de búsqueda. Si objetivo es denominar la ruta mad corta desde el nodo de origen hasta cualquier nodo de la red. Su metodologia se basa en iteraciones, de manera de que en la practica, su desarollo se complica a medida de que el tamaño de la red aumenta.
+
+-DFS Algoritm (Depth Firs Search): Este es un algoritmo recursivo que usa el principio de retroceso. Implica realizar búsquedas exhaustivas de todos los nodos, avanzando si es posible y retrocediendo si es necesario.
